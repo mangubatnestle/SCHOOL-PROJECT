@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nestle M. Mangubat - Autobiography</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, white, #caa9ff, white);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    /* Intro Section */
+    #intro {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      transition: opacity 0.8s ease;
+    }
+
+    #intro h1 {
+      font-size: 3rem;
+      color: #5a189a;
+      margin-bottom: 20px;
+    }
+
+    #intro button {
+      padding: 10px 25px;
+      font-size: 1rem;
+      color: white;
+      background-color: #7b2cbf;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #intro button:hover {
+      background-color: #5a189a;
+      transform: scale(1.05);
+    }
+
+    /* Main Wrapper for Photo + Biography Container */
+    .main-wrapper {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 20px;
+      margin-top: 50px;
+      display: none;
+    }
+
+    /* Biography Container */
+    .container {
+      width: 800px;
+      background-color: rgba(255, 255, 255, 0.95);
+      border-radius: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 40px;
+      transition: opacity 1s ease;
+    }
+
+    h2 {
+      color: #5a189a;
+      border-bottom: 2px solid #c19cff;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    .content {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .left {
+      flex: 2;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .right {
+      flex: 1;
+    }
+
+    /* Picture and Info Container */
+    .photo-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .side-photo {
+      width: 200px;
+      height: 200px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 4px solid #c19cff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    .name-info {
+      text-align: center;
+    }
+
+    .name-info h2 {
+      color: #5a189a;
+      margin: 5px 0;
+    }
+
+    .name-info p {
+      color: #555;
+      font-size: 1rem;
+      margin: 0;
+    }
+
+    /* Box Design */
+    .box {
+      background-color: #eedeff;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .box h3, h2 {
+      color: #5a189a;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    footer {
+      text-align: center;
+      margin: 40px 0 20px;
+      color: #555;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .main-wrapper {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .container {
+        width: 90%;
+      }
+
+      .side-photo {
+        width: 180px;
+        height: 180px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Intro Section -->
+  <section id="intro">
+    <h1>Hello There!</h1>
+    <button onclick="showContent()">Get to Know Me</button>
+  </section>
+
+  <!-- Biography Section + Photo Side by Side -->
+  <div class="main-wrapper" id="main-content">
+
+    <!-- Picture and Name/Info -->
+    <div class="photo-container">
+      <img src="Nes.jpg" alt="Nestle M. Mangubat" class="side-photo">
+      <div class="name-info">
+        <h2>Nestle M. Mangubat</h2>
+        <p>18 years old | Saac 1, Buaya,Lapu-Lapu City</p>
+      </div>
+    </div>
+
+    <!-- Biography Container -->
+    <div class="container">
+      <div class="content">
+        <div class="left">
+          <div class="box">
+            <h2>My Biography</h2>
+            <p>
+              Hello! You are now reading about <b>Nestle M. Mangubat’s</b> background. She was born on 
+              <b>November 11, 2006</b>, in <b>Lapu-Lapu City</b>. She lives with her loving mother, who raised her 
+              with care, strength, and understanding. Her parents separated when she was only one year old, so she 
+              grew up without experiencing a father’s love. Despite this, Nestle learned to be strong, independent, 
+              and understanding at a young age, finding comfort and motivation in her mother’s love and support.
+            </p>
+            <p>
+              Nestle is the kind of person who loves dancing, as it makes her feel happy and free. However, she 
+              usually dances only when she’s alone because she’s a bit shy and prefers to express herself privately. 
+              Most of the time, Nestle stays at home to rest, listen to music, or help her mother, but sometimes she 
+              enjoys hanging out with her friends to have fun and make memories. She also loves playing 
+              <b>Mobile Legends (ML)</b> in her free time. Nestle is a quiet but kind-hearted girl who values respect, 
+              loyalty, and honesty. She believes that even small acts of kindness can make a big difference in someone’s life.
+            </p>
+          </div>
+
+          <div class="box">
+            <h2>Educational Background</h2>
+            <p><b>Elementary School:</b> Buaya Elementary School (Graduated 2018–2019)</p>
+            <p><b>Junior High School:</b> Bankal National High School (Graduated 2022–2023)</p>
+            <p><b>Senior High School:</b> Bankal National High School (Graduated 2024–2025)</p>
+          </div>
+        </div>
+
+        <div class="right">
+          <div class="box">
+            <h3>Contact Me!</h3>
+            <p><b>Email:</b> nestlemangubat@gmail.com</p>
+            <p><b>Facebook:</b> Lee Mangubat</p>
+            <p><b>Instagram:</b> lees-ofine</p>
+            <p><b>TikTok:</b> leemangubat</p>
+            <p><b>Address:</b> Saac 1, Buaya, Lapu-Lapu City</p>
+          </div>
+
+          <div class="box">
+            <h3>Hobbies</h3>
+            <ul>
+              <li>Playing Online Games</li>
+              <li>Dancing</li>
+              <li>Listening to Music</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 | Created by Nestle M. Mangubat
+  </footer>
+
+  <script>
+    function showContent() {
+      const intro = document.getElementById('intro');
+      const main = document.getElementById('main-content');
+
+      intro.style.opacity = '0';
+      setTimeout(() => {
+        intro.style.display = 'none';
+        main.style.display = 'flex';
+        main.style.opacity = '1';
+      }, 800);
+    }
+  </script>
+
+</body>
+</html>
